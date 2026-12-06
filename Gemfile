@@ -19,7 +19,7 @@ gem "bootsnap", require: false
 gem "dotenv", "~> 3.2"
 gem "kamal", require: false
 gem "thruster", require: false
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
 
 # App gems
 
